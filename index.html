@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christopher & Regine | Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --rust: #8B4513;
+    --rust-light: #A0522D;
+    --terra: #C67B3A;
+    --bg-warm: #F5EDD8;
+    --bg-parchment: #EFE5CC;
+    --brown-dark: #2C1A0E;
+    --brown-mid: #6B3A2A;
+    --orange-bg: #D4853A;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Lato', sans-serif; overflow-x: hidden; }
+
+  /* ─── SECTION 1: HERO ─── */
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: #B0AAAA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(180,170,165,0.3) 0%, rgba(130,120,115,0.6) 100%);
+  }
+
+  .hero-hands {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-names {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    animation: fadeInUp 1.4s ease both;
+  }
+
+  .hero-name-top {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    color: #fff;
+    line-height: 1;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    animation: fadeInUp 1s 0.3s ease both;
+  }
+
+  .hero-ampersand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    color: rgba(255,255,255,0.9);
+    display: block;
+    margin: 0.3rem 0;
+    animation: fadeInUp 1s 0.5s ease both;
+  }
+
+  .hero-name-bottom {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    color: #fff;
+    line-height: 1;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    animation: fadeInUp 1s 0.7s ease both;
+  }
+
+  /* ─── SECTION 2: COUPLE PHOTO ─── */
+  .couple-section {
+    width: 100%;
+    background: var(--terra);
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px),
+      repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.02) 2px, rgba(0,0,0,0.02) 4px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8% 60px 10%;
+    gap: 40px;
+    min-height: 520px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .couple-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(180,90,20,0.4) 0%, transparent 60%);
+  }
+
+  .couple-left {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    max-width: 420px;
+  }
+
+  .couple-monogram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid rgba(255,255,255,0.6);
+    border-radius: 50%;
+    width: 80px;
+    height: 56px;
+    margin-bottom: 32px;
+  }
+
+  .couple-monogram span {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.4rem;
+    color: #fff;
+    letter-spacing: 2px;
+  }
+
+  .couple-verse {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+    color: #fff;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .couple-right {
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+    width: min(42vw, 480px);
+  }
+
+  .arch-frame { position: relative; background: transparent; }
+
+  .arch-inner {
+    background: #e8e0d8;
+    border-radius: 50% 50% 0 0 / 45% 45% 0 0;
+    overflow: hidden;
+    border: 2px solid rgba(255,255,255,0.5);
+    aspect-ratio: 0.72 / 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .arch-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  /* ─── SECTION 3: ABOUT THE WEDDING ─── */
+  .about-section {
+    width: 100%;
+    background-color: var(--bg-parchment);
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23noise)' opacity='0.07'/%3E%3C/svg%3E");
+    padding: 70px 8%;
+    position: relative;
+    border-top: 3px solid var(--rust);
+    border-bottom: 3px solid var(--rust);
+  }
+
+  .about-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--rust);
+    text-align: center;
+    letter-spacing: 0.25em;
+    margin-bottom: 50px;
+  }
+
+  .ceremony-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+  }
+
+  .ceremony-label {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    color: var(--rust);
+    text-align: center;
+  }
+
+  .rings-icon { text-align: center; }
+  .rings-svg { width: 100px; opacity: 0.7; }
+
+  .ceremony-details { text-align: left; }
+
+  .ceremony-date {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    color: var(--rust);
+    font-weight: 600;
+    line-height: 1.7;
+  }
+
+  .ceremony-venue {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(0.85rem, 1.5vw, 1rem);
+    color: var(--rust);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    line-height: 1.8;
+  }
+
+  .view-map-btn {
+    display: inline-block;
+    border: 1.5px solid var(--rust);
+    color: var(--rust);
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-decoration: none;
+    padding: 8px 20px;
+    margin-top: 10px;
+    transition: all 0.3s;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  .view-map-btn:hover { background: var(--rust); color: #fff; }
+
+  .timeline-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--rust);
+    text-align: center;
+    margin: 40px 0 50px;
+  }
+
+  .timeline {
+    display: flex;
+    justify-content: center;
+    gap: clamp(20px, 4vw, 60px);
+    flex-wrap: wrap;
+  }
+
+  .timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 120px;
+  }
+
+  .timeline-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .timeline-icon svg {
+    width: 70px;
+    height: 70px;
+    opacity: 0.65;
+    stroke: var(--rust);
+    fill: none;
+    stroke-width: 1.2;
+  }
+
+  .timeline-time {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--rust);
+    text-align: center;
+  }
+
+  .timeline-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    color: var(--brown-mid);
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  /* ─── SECTION 4: COUPLE PHOTOS ─── */
+  .photos-section {
+    width: 100%;
+    background: var(--orange-bg);
+    background-image: linear-gradient(135deg, #D4853A 0%, #C06B20 100%);
+    padding: 50px 6%;
+    position: relative;
+    overflow: hidden;
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .photos-section::before,
+  .photos-section::after {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 280px;
+    background: rgba(120,50,10,0.2);
+    border-radius: 50%;
+    filter: blur(30px);
+  }
+
+  .photos-section::before { top: -40px; left: -20px; }
+  .photos-section::after { bottom: -40px; right: -20px; }
+
+  .photos-grid {
+    display: flex;
+    gap: 3px;
+    max-width: 900px;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+
+  .photo-frame {
+    flex: 1;
+    aspect-ratio: 0.75 / 1;
+    background: #d4cdc5;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ─── SECTION 5: DRESS CODE ─── */
+  .dresscode-section {
+    width: 100%;
+    background-color: var(--bg-parchment);
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23noise)' opacity='0.07'/%3E%3C/svg%3E");
+    padding: 70px 8% 80px;
+    text-align: center;
+  }
+
+  .dresscode-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--rust);
+    letter-spacing: 0.3em;
+    margin-bottom: 16px;
+  }
+
+  .dresscode-subtitle {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    color: var(--brown-mid);
+    margin-bottom: 48px;
+  }
+
+  .color-swatches {
+    display: flex;
+    justify-content: center;
+    gap: clamp(16px, 3vw, 40px);
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+  }
+
+  .swatch-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .swatch-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: var(--brown-mid);
+    background: rgba(255,255,255,0.7);
+    padding: 4px 10px;
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+
+  .swatch-circle {
+    width: clamp(70px, 10vw, 110px);
+    height: clamp(35px, 5vw, 55px);
+    border-radius: 0 0 100px 100px;
+  }
+
+  .swatch-light-brown { background: #C9B99A; }
+  .swatch-mocha { background: #8B4513; }
+  .swatch-coffee { background: #6B2E0A; }
+  .swatch-dark { background: #2C1208; }
+
+  .dresscode-figures {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: clamp(30px, 8vw, 100px);
+  }
+
+  .figure-svg { width: clamp(100px, 15vw, 160px); }
+
+  /* ─── ATTIRE CARDS ─── */
+  .attire-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(20px, 5vw, 60px);
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .attire-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255,255,255,0.55);
+    border: 1px solid rgba(139,69,19,0.15);
+    border-radius: 12px;
+    padding: 30px 28px 24px;
+    width: clamp(180px, 26vw, 240px);
+  }
+
+  .attire-figure {
+    margin-bottom: 6px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .attire-gender {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    color: var(--terra);
+    text-transform: uppercase;
+  }
+
+  .attire-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    color: var(--rust);
+    line-height: 1.1;
+  }
+
+  .attire-desc {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(0.92rem, 1.6vw, 1.05rem);
+    color: var(--brown-mid);
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  .attire-or {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .attire-or-line {
+    width: 1px;
+    height: 50px;
+    background: rgba(139,69,19,0.25);
+  }
+
+  .attire-or-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    color: rgba(139,69,19,0.5);
+    letter-spacing: 0.1em;
+    font-style: italic;
+  }
+
+  .attire-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(0.88rem, 1.5vw, 1rem);
+    color: var(--brown-mid);
+    margin-top: 36px;
+    font-style: italic;
+    opacity: 0.75;
+  }
+
+  @media (max-width: 560px) {
+    .attire-or { flex-direction: row; }
+    .attire-or-line { width: 40px; height: 1px; }
+  }
+
+  /* ─── ENTOURAGE ─── */
+  .entourage-section {
+    background-color: var(--bg-parchment);
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23noise)' opacity='0.07'/%3E%3C/svg%3E");
+    padding: 70px 6% 80px;
+    border-top: 3px solid var(--rust);
+  }
+
+  .entourage-inner { max-width: 860px; margin: 0 auto; text-align: center; }
+
+  .section-title-parchment {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+    color: var(--rust);
+    letter-spacing: 0.25em;
+    margin-bottom: 14px;
+  }
+
+  .entourage-ornament { display: flex; justify-content: center; margin-bottom: 50px; }
+
+  .entourage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 36px 40px;
+    text-align: center;
+  }
+
+  .entourage-full { grid-column: 1 / -1; }
+  .entourage-group { padding: 0 8px; }
+
+  .entourage-role-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+    color: var(--rust);
+    margin-bottom: 10px;
+  }
+
+  .entourage-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+    color: var(--brown-mid);
+    line-height: 2;
+    font-weight: 400;
+  }
+
+  .sponsors-columns {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+
+  .sponsors-col { min-width: 180px; }
+
+  /* ─── PRENUP PHOTOS ─── */
+  .prenup-section {
+    background: var(--brown-dark);
+    background-image: linear-gradient(160deg, #1e0e06 0%, #2C1A0E 50%, #1a0d05 100%);
+    padding: 70px 5% 80px;
+    text-align: center;
+  }
+
+  .prenup-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: #F5EDD8;
+    margin-bottom: 8px;
+  }
+
+  .prenup-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: rgba(245,237,216,0.5);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+
+  .prenup-hint {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.75rem;
+    color: rgba(245,237,216,0.3);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-top: 18px;
+  }
+
+  /* ─── PRENUP GRID ─── */
+  .prenup-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .pg-cell {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    cursor: pointer;
+  }
+
+  .pg-cell img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    display: block;
+  }
+
+  .pg-cell:hover img { transform: scale(1.06); }
+
+  .pg-cell::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0);
+    transition: background 0.3s;
+  }
+
+  .pg-cell:hover::after { background: rgba(0,0,0,0.18); }
+
+  /* ─── LIGHTBOX ─── */
+  .pg-lb {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.93);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pg-lb.active { display: flex; }
+
+  .pg-lb-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 16px;
+  }
+
+  .pg-lb-img-wrap { position: relative; text-align: center; }
+
+  .pg-lb-img {
+    max-width: min(80vw, 700px);
+    max-height: 82vh;
+    object-fit: contain;
+    display: block;
+    border-radius: 4px;
+  }
+
+  .pg-nav {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background 0.2s;
+  }
+
+  .pg-nav:hover { background: rgba(255,255,255,0.22); }
+
+  .pg-close {
+    position: fixed;
+    top: 20px; right: 24px;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    z-index: 10000;
+  }
+
+  .pg-close:hover { background: rgba(255,255,255,0.25); }
+
+  .pg-counter {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.45);
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+  }
+
+  .pg-dots {
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .pg-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.22);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .pg-dot.on {
+    background: rgba(255,255,255,0.85);
+    transform: scale(1.3);
+  }
+
+  /* ─── FAQ ─── */
+  .faq-section {
+    background-color: var(--bg-parchment);
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23noise)' opacity='0.07'/%3E%3C/svg%3E");
+    padding: 70px 6% 80px;
+    border-top: 3px solid var(--rust);
+  }
+
+  .faq-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .faq-list { margin-top: 10px; text-align: left; }
+  .faq-item { border-bottom: 1px solid rgba(139,69,19,0.2); }
+  .faq-item:first-child { border-top: 1px solid rgba(139,69,19,0.2); }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 20px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+    color: var(--rust);
+    letter-spacing: 0.06em;
+    text-align: left;
+  }
+
+  .faq-question:hover { color: var(--brown-mid); }
+
+  .faq-chevron {
+    width: 18px; height: 18px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    stroke: var(--rust);
+  }
+
+  .faq-question.open .faq-chevron { transform: rotate(180deg); }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.3s ease;
+  }
+
+  .faq-answer.open { max-height: 200px; padding-bottom: 18px; }
+
+  .faq-answer p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    color: var(--brown-mid);
+    line-height: 1.75;
+    padding: 0 4px;
+  }
+
+  /* ─── GIFTS ─── */
+  .gifts-section {
+    background: var(--terra);
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.025) 2px, rgba(0,0,0,0.025) 4px),
+      repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.02) 2px, rgba(0,0,0,0.02) 4px);
+    padding: 70px 6% 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .gifts-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(180,90,20,0.35) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .gifts-inner { max-width: 680px; margin: 0 auto; position: relative; z-index: 2; }
+  .gifts-icon { margin-bottom: 20px; }
+
+  .gifts-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    color: #fff;
+    margin-bottom: 14px;
+    text-shadow: 0 2px 16px rgba(0,0,0,0.15);
+  }
+
+  .gifts-divider {
+    width: 60px; height: 1.5px;
+    background: rgba(255,255,255,0.5);
+    margin: 0 auto 30px;
+  }
+
+  .gifts-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    color: rgba(255,255,255,0.9);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+
+  .gifts-accounts {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 36px 0;
+    flex-wrap: wrap;
+  }
+
+  .gifts-account-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(4px);
+    border-radius: 8px;
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-align: left;
+    min-width: 240px;
+    transition: background 0.2s;
+  }
+
+  .gifts-account-card:hover { background: rgba(255,255,255,0.18); }
+
+  .gifts-bank-name {
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 4px;
+  }
+
+  .gifts-account-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .gifts-account-num {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.65);
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+
+  .gifts-closing {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    color: rgba(255,255,255,0.75);
+    font-style: italic;
+    margin-top: 10px;
+  }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .couple-section { flex-direction: column; padding: 50px 6%; align-items: center; }
+    .couple-right { width: 70vw; }
+    .ceremony-info { flex-direction: column; gap: 24px; align-items: center; text-align: center; }
+    .ceremony-details { text-align: center; }
+    .sponsors-columns { flex-direction: column; gap: 0; }
+  }
+
+  @media (max-width: 600px) {
+    .prenup-grid { grid-template-columns: repeat(2, 1fr); }
+    .pg-nav { width: 36px; height: 36px; font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ SECTION 1: HERO ═══════════ -->
+<section class="hero">
+  <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.04" xmlns="http://www.w3.org/2000/svg">
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4"/><feColorMatrix type="saturate" values="0"/></filter>
+    <rect width="100%" height="100%" filter="url(#n)"/>
+  </svg>
+
+  <img src="assets/JPS_1559.jpg" alt="hands" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.85; z-index:0;">
+
+  <div class="hero-hands">
+    <div class="hero-names">
+      <div class="hero-name-top">Christopher</div>
+      <span class="hero-ampersand">&amp;</span>
+      <div class="hero-name-bottom">Regine</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 2: COUPLE PHOTO ═══════════ -->
+<section class="couple-section">
+  <div class="couple-left">
+    <div class="couple-monogram">
+      <span>C&amp;G</span>
+    </div>
+    <p class="couple-verse">
+      "Therefore, what God<br>
+      has yoked together,<br>
+      let no man put apart."<br>
+      – Mark 10:9
+    </p>
+  </div>
+
+  <div class="couple-right">
+    <div class="arch-frame">
+      <div class="arch-inner">
+        <img src="assets/JPS_0907.jpg" alt="Christopher and Regine">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 3: ABOUT THE WEDDING ═══════════ -->
+<section class="about-section">
+  <h2 class="about-title">ABOUT THE WEDDING</h2>
+
+  <div class="ceremony-info">
+
+    <!-- Ceremony -->
+    <div class="ceremony-details" style="text-align:center">
+      <div class="ceremony-label">Ceremony</div>
+      <div class="rings-icon" style="margin:16px 0 12px">
+        <svg class="rings-svg" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="42" cy="30" r="24" stroke="#8B4513" stroke-width="2.5" fill="none"/>
+          <circle cx="78" cy="30" r="24" stroke="#8B4513" stroke-width="2.5" fill="none"/>
+          <path d="M54 18 Q60 12 66 18" stroke="#8B4513" stroke-width="2" fill="none"/>
+          <path d="M54 42 Q60 48 66 42" stroke="#8B4513" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="ceremony-date">
+        Tuesday, April 21, 2026<br>
+        at 2:00 PM
+      </div>
+      <div class="ceremony-venue" style="margin-top:8px">
+        Kingdom Hall of<br>Jehovah's Witnesses
+      </div>
+      <a href="https://www.google.com/maps?ll=11.213329,123.110636&z=15&t=m&hl=en&gl=PH&mapclient=embed&cid=8762752003647485823" target="_blank" class="view-map-btn">VIEW MAP</a>
+    </div>
+
+    <!-- Divider -->
+    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0.4">
+      <div style="width:1px;height:60px;background:var(--rust)"></div>
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10" cy="10" r="8" stroke="#8B4513" stroke-width="1.2"/>
+        <circle cx="10" cy="10" r="2" fill="#8B4513"/>
+      </svg>
+      <div style="width:1px;height:60px;background:var(--rust)"></div>
+    </div>
+
+    <!-- Reception -->
+    <div class="ceremony-details" style="text-align:center">
+      <div class="ceremony-label">Reception</div>
+      <div style="margin:16px 0 12px;text-align:center">
+        <svg viewBox="0 0 100 60" width="90" height="54" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.7">
+          <rect x="10" y="28" width="80" height="26" rx="2" stroke="#8B4513" stroke-width="2"/>
+          <path d="M10 28 L50 10 L90 28" stroke="#8B4513" stroke-width="2"/>
+          <rect x="36" y="38" width="28" height="16" rx="1" stroke="#8B4513" stroke-width="1.5"/>
+          <rect x="18" y="34" width="16" height="12" rx="1" stroke="#8B4513" stroke-width="1.2"/>
+          <rect x="66" y="34" width="16" height="12" rx="1" stroke="#8B4513" stroke-width="1.2"/>
+        </svg>
+      </div>
+      <div class="ceremony-date">
+        Tuesday, April 21, 2026<br>
+        at 4:00 PM
+      </div>
+      <div class="ceremony-venue" style="margin-top:8px">
+        Caza Iyang Resort Hotel<br>
+        D.B. Oñate St, Brgy. Poblacion<br>
+        Concepcion, Iloilo 5013
+      </div>
+      <a href="https://www.google.com/maps?ll=11.21864,123.101028&z=15&t=m&hl=en&gl=PH&mapclient=embed&cid=6007266102892430706" target="_blank" class="view-map-btn">VIEW MAP</a>
+    </div>
+
+  </div>
+
+  <h3 class="timeline-title">Wedding Day Timeline</h3>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="40" r="20" stroke-width="2"/>
+          <circle cx="52" cy="40" r="20" stroke-width="2"/>
+          <path d="M34 28 Q40 22 46 28" stroke-width="1.5"/>
+          <path d="M34 52 Q40 58 46 52" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="timeline-time">2:00PM</div>
+      <div class="timeline-label">Wedding Ceremony</div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="24" width="60" height="42" rx="5" stroke-width="2"/>
+          <circle cx="40" cy="44" r="14" stroke-width="2"/>
+          <circle cx="40" cy="44" r="8" stroke-width="1.5"/>
+          <path d="M28 24 L32 16 L48 16 L52 24" stroke-width="2"/>
+          <circle cx="58" cy="34" r="4" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="timeline-time">4:00PM</div>
+      <div class="timeline-label">Photo Session</div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="40" cy="22" rx="26" ry="8" stroke-width="1.5"/>
+          <ellipse cx="25" cy="38" rx="14" ry="10" stroke-width="1.5"/>
+          <circle cx="50" cy="40" r="8" stroke-width="1.5"/>
+          <ellipse cx="38" cy="55" rx="18" ry="7" stroke-width="1.5"/>
+          <line x1="18" y1="60" x2="62" y2="60" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="timeline-time">5:00PM</div>
+      <div class="timeline-label">Cocktail (Pika-Pika)</div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="40" cy="56" rx="28" ry="10" stroke-width="2"/>
+          <line x1="40" y1="46" x2="40" y2="56" stroke-width="2"/>
+          <ellipse cx="40" cy="36" rx="20" ry="12" stroke-width="1.5"/>
+          <path d="M22 46 Q24 60 40 66 Q56 60 58 46" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="timeline-time">6:00PM</div>
+      <div class="timeline-label">Dinner Reception</div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="28" width="44" height="36" rx="3" stroke-width="2"/>
+          <path d="M18 28 L40 20 L62 28" stroke-width="2"/>
+          <path d="M28 64 L28 44 L52 44 L52 64" stroke-width="1.5"/>
+          <line x1="34" y1="34" x2="46" y2="34" stroke-width="1.5"/>
+          <path d="M34 26 Q40 20 46 26" stroke-width="1.5"/>
+          <circle cx="40" cy="17" r="5" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="timeline-time">9:00PM</div>
+      <div class="timeline-label">Send Off</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 4: COUPLE PHOTOS ═══════════ -->
+<section class="photos-section">
+  <div class="photos-grid">
+    <div class="photo-frame">
+      <img src="assets/JPS_1292.jpg" alt="Christopher and Regine">
+    </div>
+    <div class="photo-frame">
+      <img src="assets/JPS_1305.jpg" alt="Christopher and Regine">
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 5: DRESS CODE ═══════════ -->
+<section class="dresscode-section">
+  <h2 class="dresscode-title">DRESS CODE</h2>
+  <p class="dresscode-subtitle">We would be pleased to see you wearing these colors.</p>
+
+  <div class="color-swatches">
+    <div class="swatch-item">
+      <span class="swatch-label">LIGHT BROWN</span>
+      <div class="swatch-circle swatch-light-brown"></div>
+    </div>
+    <div class="swatch-item">
+      <span class="swatch-label">MOCHA BEIGE</span>
+      <div class="swatch-circle swatch-mocha"></div>
+    </div>
+    <div class="swatch-item">
+      <span class="swatch-label">COFFEE BROWN</span>
+      <div class="swatch-circle swatch-coffee"></div>
+    </div>
+    <div class="swatch-item">
+      <span class="swatch-label">DARK BROWN</span>
+      <div class="swatch-circle swatch-dark"></div>
+    </div>
+  </div>
+
+  <!-- Attire Cards -->
+  <div class="attire-cards">
+
+    <!-- FOR HIM -->
+    <div class="attire-card">
+      <div class="attire-figure">
+        <svg viewBox="0 0 120 220" fill="none" xmlns="http://www.w3.org/2000/svg" width="110" height="200">
+          <ellipse cx="60" cy="28" rx="18" ry="20" fill="#D4A882" stroke="#8B4513" stroke-width="1.2"/>
+          <rect x="54" y="46" width="12" height="10" fill="#D4A882"/>
+          <path d="M30 58 Q60 52 90 58 L96 130 Q60 136 24 130 Z" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
+          <path d="M54 56 L60 72 L66 56" stroke="#8B4513" stroke-width="1" fill="none"/>
+          <line x1="60" y1="72" x2="60" y2="128" stroke="#8B4513" stroke-width="0.6" opacity="0.5"/>
+          <line x1="56" y1="82" x2="64" y2="82" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
+          <line x1="55" y1="93" x2="65" y2="93" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
+          <line x1="55" y1="104" x2="65" y2="104" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
+          <line x1="55" y1="115" x2="65" y2="115" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
+          <path d="M30 58 L14 90 Q12 96 18 98 L34 70" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
+          <path d="M90 58 L106 90 Q108 96 102 98 L86 70" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
+          <path d="M24 130 L34 210 L56 210 L60 155 L64 210 L86 210 L96 130 Z" fill="#2C1A0E" stroke="#3a2510" stroke-width="1"/>
+          <line x1="42" y1="140" x2="38" y2="208" stroke="#4a3020" stroke-width="0.6"/>
+          <line x1="78" y1="140" x2="82" y2="208" stroke="#4a3020" stroke-width="0.6"/>
+          <ellipse cx="38" cy="212" rx="12" ry="5" fill="#1a0d05"/>
+          <ellipse cx="82" cy="212" rx="12" ry="5" fill="#1a0d05"/>
+        </svg>
+      </div>
+      <div class="attire-gender">For Him</div>
+      <div class="attire-name">Barong Tagalog</div>
+      <div class="attire-desc">
+        Barong or Long-Sleeves<br>
+        paired with Black or<br>Dark Brown Slacks
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="attire-or">
+      <div class="attire-or-line"></div>
+      <span class="attire-or-text">or</span>
+      <div class="attire-or-line"></div>
+    </div>
+
+    <!-- FOR HER -->
+    <div class="attire-card">
+      <div class="attire-figure">
+        <svg viewBox="0 0 120 220" fill="none" xmlns="http://www.w3.org/2000/svg" width="110" height="200">
+          <ellipse cx="60" cy="24" rx="20" ry="22" fill="#2C1A0E"/>
+          <path d="M40 24 Q38 50 42 58" stroke="#2C1A0E" stroke-width="6" stroke-linecap="round"/>
+          <path d="M80 24 Q82 50 78 58" stroke="#2C1A0E" stroke-width="6" stroke-linecap="round"/>
+          <ellipse cx="60" cy="26" rx="16" ry="18" fill="#D4A882" stroke="#8B4513" stroke-width="1"/>
+          <rect x="55" y="42" width="10" height="10" fill="#D4A882"/>
+          <path d="M38 54 Q60 48 82 54 L86 100 Q60 106 34 100 Z" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
+          <path d="M50 54 Q60 66 70 54" stroke="#6B2E0A" stroke-width="1.2" fill="none"/>
+          <path d="M38 54 L28 72 Q26 78 32 80 L40 64" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
+          <path d="M82 54 L92 72 Q94 78 88 80 L80 64" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
+          <path d="M34 100 Q20 140 16 210 L104 210 Q100 140 86 100 Q60 108 34 100 Z" fill="#6B2E0A" stroke="#4a1e08" stroke-width="1"/>
+          <path d="M50 108 Q44 150 36 205" stroke="#8B4513" stroke-width="0.7" opacity="0.4"/>
+          <path d="M70 108 Q76 150 84 205" stroke="#8B4513" stroke-width="0.7" opacity="0.4"/>
+          <ellipse cx="38" cy="213" rx="11" ry="5" fill="#1a0d05"/>
+          <ellipse cx="82" cy="213" rx="11" ry="5" fill="#1a0d05"/>
+          <rect x="44" y="213" width="3" height="7" fill="#1a0d05"/>
+          <rect x="88" y="213" width="3" height="7" fill="#1a0d05"/>
+        </svg>
+      </div>
+      <div class="attire-gender">For Her</div>
+      <div class="attire-name">Formal Dress</div>
+      <div class="attire-desc">
+        Formal Dress or Smart Casual<br>
+        (Slacks with a Blouse)<br>
+        in the dress code palette
+      </div>
+    </div>
+
+  </div>
+
+  <p class="attire-note">Kindly avoid wearing white, ivory, or solid black as these are reserved for the couple and their entourage.</p>
+
+</section>
+
+<!-- ═══════════ SECTION 6: THE ENTOURAGE ═══════════ -->
+<section class="entourage-section">
+  <div class="entourage-inner">
+    <h2 class="section-title-parchment">THE ENTOURAGE</h2>
+    <div class="entourage-ornament">
+      <svg viewBox="0 0 200 20" width="200" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="10" x2="80" y2="10" stroke="#8B4513" stroke-width="0.8" opacity="0.5"/>
+        <circle cx="100" cy="10" r="4" fill="none" stroke="#8B4513" stroke-width="1"/>
+        <circle cx="100" cy="10" r="1.5" fill="#8B4513"/>
+        <line x1="120" y1="10" x2="200" y2="10" stroke="#8B4513" stroke-width="0.8" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <div class="entourage-grid">
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Parents of the Groom</h3>
+        <p class="entourage-name">Mr. &amp; Mrs. Juan dela Cruz</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Parents of the Bride</h3>
+        <p class="entourage-name">Mr. &amp; Mrs. Pedro Santos</p>
+      </div>
+
+      <div class="entourage-group entourage-full">
+        <h3 class="entourage-role-title">Principal Sponsors</h3>
+        <div class="sponsors-columns">
+          <div class="sponsors-col">
+            <p class="entourage-name">Mr. &amp; Mrs. Roberto Reyes</p>
+            <p class="entourage-name">Mr. &amp; Mrs. Antonio Garcia</p>
+            <p class="entourage-name">Mr. &amp; Mrs. Eduardo Flores</p>
+          </div>
+          <div class="sponsors-col">
+            <p class="entourage-name">Mr. &amp; Mrs. Manuel Torres</p>
+            <p class="entourage-name">Mr. &amp; Mrs. Carlos Ramos</p>
+            <p class="entourage-name">Mr. &amp; Mrs. Jose Mendoza</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Best Man</h3>
+        <p class="entourage-name">Marco dela Cruz</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Maid of Honor</h3>
+        <p class="entourage-name">Sofia Santos</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Groomsmen</h3>
+        <p class="entourage-name">Luis Reyes</p>
+        <p class="entourage-name">Miguel Torres</p>
+        <p class="entourage-name">Paolo Garcia</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Bridesmaids</h3>
+        <p class="entourage-name">Maria Flores</p>
+        <p class="entourage-name">Ana Ramos</p>
+        <p class="entourage-name">Lea Mendoza</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Candle Sponsors</h3>
+        <p class="entourage-name">David &amp; Claire Lim</p>
+      </div>
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Veil Sponsors</h3>
+        <p class="entourage-name">James &amp; Nicole Cruz</p>
+      </div>
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Cord Sponsors</h3>
+        <p class="entourage-name">Daniel &amp; Patricia Tan</p>
+      </div>
+
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Ring Bearer</h3>
+        <p class="entourage-name">Liam dela Cruz</p>
+      </div>
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Bible Bearer</h3>
+        <p class="entourage-name">Noah Santos</p>
+      </div>
+      <div class="entourage-group">
+        <h3 class="entourage-role-title">Flower Girl</h3>
+        <p class="entourage-name">Ella Reyes</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 7: PRENUP PHOTOS ═══════════ -->
+<section class="prenup-section">
+  <h2 class="prenup-title">Our Prenup Photos</h2>
+  <p class="prenup-subtitle">A glimpse of our love story</p>
+
+  <div class="prenup-grid" id="pgGrid"></div>
+  <p class="prenup-hint">Click any photo to view</p>
+
+  <!-- LIGHTBOX -->
+  <div class="pg-lb" id="pgLb">
+    <button class="pg-close" id="pgClose">&#x2715;</button>
+    <div class="pg-lb-inner">
+      <button class="pg-nav" id="pgPrev">&#8592;</button>
+      <div class="pg-lb-img-wrap">
+        <img class="pg-lb-img" id="pgLbImg" src="" alt="Christopher and Regine">
+        <div class="pg-dots" id="pgDots"></div>
+      </div>
+      <button class="pg-nav" id="pgNext">&#8594;</button>
+    </div>
+    <div class="pg-counter" id="pgCounter"></div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 8: FAQ ═══════════ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <h2 class="section-title-parchment">Frequently Asked Questions</h2>
+    <div class="entourage-ornament">
+      <svg viewBox="0 0 200 20" width="200" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="10" x2="80" y2="10" stroke="#8B4513" stroke-width="0.8" opacity="0.5"/>
+        <circle cx="100" cy="10" r="4" fill="none" stroke="#8B4513" stroke-width="1"/>
+        <circle cx="100" cy="10" r="1.5" fill="#8B4513"/>
+        <line x1="120" y1="10" x2="200" y2="10" stroke="#8B4513" stroke-width="0.8" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Is the event indoors or outdoors?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>The ceremony and reception will be held indoors at Hacienda Verde Clubhouse, Pavia, Iloilo. Dress comfortably — the venue is air-conditioned.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Is there parking available?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! Ample parking is available at the venue. Guests are encouraged to carpool when possible.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Are children welcome?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>We love your little ones! Children are welcome to join the celebration. Please let us know in advance so we can accommodate them accordingly.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Can I take photos during the ceremony?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>We kindly ask guests to be fully present during the ceremony and refrain from taking photos. Our professional photographer will capture every beautiful moment. During the reception, feel free to snap away!</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Will there be a shuttle service?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>At this time, no shuttle service is provided. We recommend arranging your own transportation. Ride-sharing apps and taxis are available in the area.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>What is the RSVP deadline?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>We kindly ask you to RSVP by December 1, 2025. This helps us finalize seating and catering arrangements. Please reach out to us directly to confirm your attendance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SECTION 9: A NOTE ON GIFTS ═══════════ -->
+<section class="gifts-section">
+  <div class="gifts-inner">
+    <div class="gifts-icon">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="90" height="90">
+        <rect x="15" y="45" width="70" height="46" rx="3" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+        <rect x="10" y="34" width="80" height="16" rx="3" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+        <line x1="50" y1="34" x2="50" y2="91" stroke="rgba(255,255,255,0.6)" stroke-width="3"/>
+        <line x1="10" y1="42" x2="90" y2="42" stroke="rgba(255,255,255,0.6)" stroke-width="3"/>
+        <path d="M50 34 Q34 18 28 24 Q22 30 38 34" stroke="rgba(255,255,255,0.7)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M50 34 Q66 18 72 24 Q78 30 62 34" stroke="rgba(255,255,255,0.7)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="50" cy="34" r="4" fill="rgba(255,255,255,0.5)" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <h2 class="gifts-title">A Note on Gifts</h2>
+    <div class="gifts-divider"></div>
+
+    <p class="gifts-text">
+      Your presence at our wedding is the greatest gift of all. However, if you wish to give something, a monetary gift would be most appreciated as we save up for our future together.
+    </p>
+
+    <p class="gifts-text">
+      If you prefer to give a physical gift, a gift registry is available at the reception venue. Kindly drop it at the designated gifts table during the event.
+    </p>
+
+    <div class="gifts-accounts">
+      <div class="gifts-account-card">
+        <div class="gifts-bank-logo">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="32" height="32" rx="6" fill="rgba(139,69,19,0.15)" stroke="#8B4513" stroke-width="1.5"/>
+            <line x1="10" y1="20" x2="30" y2="20" stroke="#8B4513" stroke-width="1.5"/>
+            <line x1="20" y1="10" x2="20" y2="30" stroke="#8B4513" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="gifts-bank-name">BDO Unibank</div>
+          <div class="gifts-account-name">Christopher &amp; Regine</div>
+          <div class="gifts-account-num">Account No: 1234-5678-9012</div>
+        </div>
+      </div>
+
+      <div class="gifts-account-card">
+        <div class="gifts-bank-logo">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="32" height="32" rx="6" fill="rgba(139,69,19,0.15)" stroke="#8B4513" stroke-width="1.5"/>
+            <circle cx="20" cy="20" r="9" stroke="#8B4513" stroke-width="1.5"/>
+            <line x1="20" y1="12" x2="20" y2="14" stroke="#8B4513" stroke-width="1.5"/>
+            <line x1="20" y1="26" x2="20" y2="28" stroke="#8B4513" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="gifts-bank-name">GCash</div>
+          <div class="gifts-account-name">Christopher dela Cruz</div>
+          <div class="gifts-account-num">+63 912 345 6789</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="gifts-closing">
+      We are deeply grateful for your love and support as we begin this new chapter. ♡
+    </p>
+  </div>
+</section>
+
+<script>
+  /* ─── FAQ TOGGLE ─── */
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const isOpen = btn.classList.contains('open');
+    document.querySelectorAll('.faq-question.open').forEach(q => {
+      q.classList.remove('open');
+      q.nextElementSibling.classList.remove('open');
+    });
+    if (!isOpen) {
+      btn.classList.add('open');
+      answer.classList.add('open');
+    }
+  }
+
+  /* ─── PRENUP PHOTO LIGHTBOX ─── */
+  (function () {
+    // ↓↓ UPDATE THESE FILENAMES WITH YOUR ACTUAL PHOTOS ↓↓
+    const photos = [
+      'assets/photo1.jpg',
+      'assets/photo2.jpg',
+      'assets/photo3.jpg',
+      'assets/photo4.jpg',
+      'assets/photo5.jpg',
+      'assets/photo6.jpg',
+      'assets/photo7.jpg',
+      'assets/photo8.jpg',
+      'assets/photo9.jpg',
+      'assets/photo10.jpg',
+      'assets/photo11.jpg',
+      'assets/photo12.jpg'
+    ];
+
+    let cur = 0;
+    const grid    = document.getElementById('pgGrid');
+    const lb      = document.getElementById('pgLb');
+    const lbImg   = document.getElementById('pgLbImg');
+    const counter = document.getElementById('pgCounter');
+    const dotsEl  = document.getElementById('pgDots');
+
+    /* Build grid thumbnails */
+    photos.forEach(function (src, i) {
+      const cell = document.createElement('div');
+      cell.className = 'pg-cell';
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = 'Christopher and Regine';
+      img.loading = 'lazy';
+      cell.appendChild(img);
+      cell.addEventListener('click', function () { openLb(i); });
+      grid.appendChild(cell);
+    });
+
+    /* Build dots */
+    photos.forEach(function (_, i) {
+      const d = document.createElement('div');
+      d.className = 'pg-dot';
+      d.addEventListener('click', function () { go(i); });
+      dotsEl.appendChild(d);
+    });
+
+    function openLb(i) {
+      cur = i;
+      lb.classList.add('active');
+      show();
+      document.addEventListener('keydown', onKey);
+    }
+
+    function closeLb() {
+      lb.classList.remove('active');
+      document.removeEventListener('keydown', onKey);
+    }
+
+    function go(i) {
+      cur = (i + photos.length) % photos.length;
+      show();
+    }
+
+    function show() {
+      lbImg.src = photos[cur];
+      counter.textContent = (cur + 1) + ' / ' + photos.length;
+      dotsEl.querySelectorAll('.pg-dot').forEach(function (d, i) {
+        d.classList.toggle('on', i === cur);
+      });
+    }
+
+    function onKey(e) {
+      if (e.key === 'ArrowRight') go(cur + 1);
+      if (e.key === 'ArrowLeft')  go(cur - 1);
+      if (e.key === 'Escape')     closeLb();
+    }
+
+    document.getElementById('pgPrev').addEventListener('click', function () { go(cur - 1); });
+    document.getElementById('pgNext').addEventListener('click', function () { go(cur + 1); });
+    document.getElementById('pgClose').addEventListener('click', closeLb);
+
+    /* Click outside photo to close */
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+
+    /* Touch swipe support */
+    var touchStartX = 0;
+    lb.addEventListener('touchstart', function (e) {
+      touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    lb.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 50) go(dx < 0 ? cur + 1 : cur - 1);
+    }, { passive: true });
+  })();
+</script>
+
+</body>
+</html>

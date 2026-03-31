@@ -330,7 +330,7 @@
 
   .photos-grid {
     display: flex;
-    gap: 3px;
+    gap: 24px;
     max-width: 900px;
     width: 100%;
     position: relative;
@@ -432,11 +432,11 @@
     flex-direction: column;
     align-items: center;
     gap: 12px;
-    background: rgba(255,255,255,0.55);
-    border: 1px solid rgba(139,69,19,0.15);
-    border-radius: 12px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
     padding: 30px 28px 24px;
-    width: clamp(180px, 26vw, 240px);
+    width: clamp(220px, 30vw, 290px);
   }
 
   .attire-figure {
@@ -444,6 +444,16 @@
     display: flex;
     align-items: flex-end;
     justify-content: center;
+  }
+
+  .attire-figure img {
+    width: 210px;
+    height: 360px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0;
+    background: transparent;
+    mix-blend-mode: multiply;
   }
 
   .attire-gender {
@@ -536,17 +546,18 @@
 
   .entourage-role-title {
     font-family: 'Great Vibes', cursive;
-    font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
     color: var(--rust);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }
 
   .entourage-name {
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+    font-size: clamp(1.1rem, 1.9vw, 1.3rem);
     color: var(--brown-mid);
-    line-height: 2;
+    line-height: 2.3;
     font-weight: 400;
+    letter-spacing: 0.01em;
   }
 
   .sponsors-columns {
@@ -589,6 +600,68 @@
     letter-spacing: 0.18em;
     text-transform: uppercase;
     margin-top: 18px;
+  }
+
+  /* ─── PRENUP VIDEO — PORTRAIT ─── */
+  .prenup-video-wrap {
+    max-width: 420px;           /* narrower to suit portrait */
+    margin: 0 auto 56px;
+  }
+
+  .prenup-video-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 22px;
+  }
+
+  .prenup-video-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    color: rgba(245,237,216,0.45);
+    text-transform: uppercase;
+  }
+
+  .prenup-video-tagline {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    color: rgba(245,237,216,0.92);
+    line-height: 1.2;
+  }
+
+  .prenup-video-frame {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    background: #0d0604;
+    /* Portrait aspect ratio 9:16 */
+    aspect-ratio: 9 / 16;
+    max-height: 75vh;           /* prevents it going too tall on large screens */
+    margin: 0 auto;
+  }
+
+  .prenup-video-frame video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;          /* fills the portrait frame cleanly */
+  }
+
+  /* For YouTube/Vimeo portrait embeds, wrap in an inner div */
+  .prenup-video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+  }
+
+  .prenup-video-ornament {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
   }
 
   /* ─── PRENUP GRID ─── */
@@ -900,6 +973,7 @@
   @media (max-width: 600px) {
     .prenup-grid { grid-template-columns: repeat(2, 1fr); }
     .pg-nav { width: 36px; height: 36px; font-size: 1rem; }
+    .prenup-video-wrap { max-width: 85vw; }   /* a bit wider on small phones */
   }
 </style>
 </head>
@@ -1125,24 +1199,7 @@
     <!-- FOR HIM -->
     <div class="attire-card">
       <div class="attire-figure">
-        <svg viewBox="0 0 120 220" fill="none" xmlns="http://www.w3.org/2000/svg" width="110" height="200">
-          <ellipse cx="60" cy="28" rx="18" ry="20" fill="#D4A882" stroke="#8B4513" stroke-width="1.2"/>
-          <rect x="54" y="46" width="12" height="10" fill="#D4A882"/>
-          <path d="M30 58 Q60 52 90 58 L96 130 Q60 136 24 130 Z" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
-          <path d="M54 56 L60 72 L66 56" stroke="#8B4513" stroke-width="1" fill="none"/>
-          <line x1="60" y1="72" x2="60" y2="128" stroke="#8B4513" stroke-width="0.6" opacity="0.5"/>
-          <line x1="56" y1="82" x2="64" y2="82" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
-          <line x1="55" y1="93" x2="65" y2="93" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
-          <line x1="55" y1="104" x2="65" y2="104" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
-          <line x1="55" y1="115" x2="65" y2="115" stroke="#8B4513" stroke-width="0.5" opacity="0.4"/>
-          <path d="M30 58 L14 90 Q12 96 18 98 L34 70" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
-          <path d="M90 58 L106 90 Q108 96 102 98 L86 70" fill="#C9B99A" stroke="#8B4513" stroke-width="1.2"/>
-          <path d="M24 130 L34 210 L56 210 L60 155 L64 210 L86 210 L96 130 Z" fill="#2C1A0E" stroke="#3a2510" stroke-width="1"/>
-          <line x1="42" y1="140" x2="38" y2="208" stroke="#4a3020" stroke-width="0.6"/>
-          <line x1="78" y1="140" x2="82" y2="208" stroke="#4a3020" stroke-width="0.6"/>
-          <ellipse cx="38" cy="212" rx="12" ry="5" fill="#1a0d05"/>
-          <ellipse cx="82" cy="212" rx="12" ry="5" fill="#1a0d05"/>
-        </svg>
+        <img src="assets/attire-him.png" alt="Attire for Him">
       </div>
       <div class="attire-gender">For Him</div>
       <div class="attire-name">Barong Tagalog</div>
@@ -1162,24 +1219,7 @@
     <!-- FOR HER -->
     <div class="attire-card">
       <div class="attire-figure">
-        <svg viewBox="0 0 120 220" fill="none" xmlns="http://www.w3.org/2000/svg" width="110" height="200">
-          <ellipse cx="60" cy="24" rx="20" ry="22" fill="#2C1A0E"/>
-          <path d="M40 24 Q38 50 42 58" stroke="#2C1A0E" stroke-width="6" stroke-linecap="round"/>
-          <path d="M80 24 Q82 50 78 58" stroke="#2C1A0E" stroke-width="6" stroke-linecap="round"/>
-          <ellipse cx="60" cy="26" rx="16" ry="18" fill="#D4A882" stroke="#8B4513" stroke-width="1"/>
-          <rect x="55" y="42" width="10" height="10" fill="#D4A882"/>
-          <path d="M38 54 Q60 48 82 54 L86 100 Q60 106 34 100 Z" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
-          <path d="M50 54 Q60 66 70 54" stroke="#6B2E0A" stroke-width="1.2" fill="none"/>
-          <path d="M38 54 L28 72 Q26 78 32 80 L40 64" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
-          <path d="M82 54 L92 72 Q94 78 88 80 L80 64" fill="#8B4513" stroke="#6B2E0A" stroke-width="1"/>
-          <path d="M34 100 Q20 140 16 210 L104 210 Q100 140 86 100 Q60 108 34 100 Z" fill="#6B2E0A" stroke="#4a1e08" stroke-width="1"/>
-          <path d="M50 108 Q44 150 36 205" stroke="#8B4513" stroke-width="0.7" opacity="0.4"/>
-          <path d="M70 108 Q76 150 84 205" stroke="#8B4513" stroke-width="0.7" opacity="0.4"/>
-          <ellipse cx="38" cy="213" rx="11" ry="5" fill="#1a0d05"/>
-          <ellipse cx="82" cy="213" rx="11" ry="5" fill="#1a0d05"/>
-          <rect x="44" y="213" width="3" height="7" fill="#1a0d05"/>
-          <rect x="88" y="213" width="3" height="7" fill="#1a0d05"/>
-        </svg>
+        <img src="assets/attire-her.png" alt="Attire for Her">
       </div>
       <div class="attire-gender">For Her</div>
       <div class="attire-name">Formal Dress</div>
@@ -1293,6 +1333,60 @@
 <section class="prenup-section">
   <h2 class="prenup-title">Our Prenup Photos</h2>
   <p class="prenup-subtitle">A glimpse of our love story</p>
+
+  <!-- ── VIDEO TEASER ── -->
+  <div class="prenup-video-wrap">
+
+    <div class="prenup-video-label">
+      <span class="prenup-video-eyebrow">Before the vows</span>
+      <span class="prenup-video-tagline">A little sneak peek of our love story</span>
+    </div>
+
+    <div class="prenup-video-frame">
+      <!--
+        OPTION A — Self-hosted portrait video file:
+        The frame uses aspect-ratio: 9/16 and object-fit: cover
+        so your vertical video fills the frame perfectly.
+      -->
+      <video
+        controls
+        playsinline
+        poster="assets/video-poster.jpg"
+      >
+        <source src="assets/prenup-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <!--
+        OPTION B — YouTube portrait embed (uncomment and replace YOUR_VIDEO_ID):
+        <iframe
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID?rel=0&modestbranding=1"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      -->
+
+      <!--
+        OPTION C — Vimeo portrait embed (uncomment and replace YOUR_VIDEO_ID):
+        <iframe
+          src="https://player.vimeo.com/video/YOUR_VIDEO_ID?color=F5EDD8&title=0&byline=0&portrait=0"
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      -->
+    </div>
+
+    <div class="prenup-video-ornament">
+      <svg viewBox="0 0 200 14" width="160" height="14" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="7" x2="80" y2="7" stroke="rgba(245,237,216,0.25)" stroke-width="0.8"/>
+        <circle cx="100" cy="7" r="3.5" fill="none" stroke="rgba(245,237,216,0.4)" stroke-width="1"/>
+        <circle cx="100" cy="7" r="1.2" fill="rgba(245,237,216,0.5)"/>
+        <line x1="120" y1="7" x2="200" y2="7" stroke="rgba(245,237,216,0.25)" stroke-width="0.8"/>
+      </svg>
+    </div>
+
+  </div>
+  <!-- ── END VIDEO TEASER ── -->
 
   <div class="prenup-grid" id="pgGrid"></div>
   <p class="prenup-hint">Click any photo to view</p>
@@ -1471,7 +1565,6 @@
 
   /* ─── PRENUP PHOTO LIGHTBOX ─── */
   (function () {
-    // ↓↓ UPDATE THESE FILENAMES WITH YOUR ACTUAL PHOTOS ↓↓
     const photos = [
       'assets/photo1.jpg',
       'assets/photo2.jpg',
@@ -1494,7 +1587,6 @@
     const counter = document.getElementById('pgCounter');
     const dotsEl  = document.getElementById('pgDots');
 
-    /* Build grid thumbnails */
     photos.forEach(function (src, i) {
       const cell = document.createElement('div');
       cell.className = 'pg-cell';
@@ -1507,7 +1599,6 @@
       grid.appendChild(cell);
     });
 
-    /* Build dots */
     photos.forEach(function (_, i) {
       const d = document.createElement('div');
       d.className = 'pg-dot';
@@ -1550,12 +1641,10 @@
     document.getElementById('pgNext').addEventListener('click', function () { go(cur + 1); });
     document.getElementById('pgClose').addEventListener('click', closeLb);
 
-    /* Click outside photo to close */
     lb.addEventListener('click', function (e) {
       if (e.target === lb) closeLb();
     });
 
-    /* Touch swipe support */
     var touchStartX = 0;
     lb.addEventListener('touchstart', function (e) {
       touchStartX = e.touches[0].clientX;
@@ -1568,4 +1657,4 @@
 </script>
 
 </body>
-</html>
+</html> 
